@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI for Banking & Fraud Prevention</title>
+  <style>
+    /* Reset & base */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f9fafb;
+      color: #333;
+    }
+    a {
+      color: #0066ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Container */
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header & Hero */
+    header {
+      background: #0047b3;
+      color: white;
+      padding: 3rem 1.5rem 6rem 1.5rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 1rem;
+      font-size: 2.75rem;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+    header p {
+      font-size: 1.2rem;
+      max-width: 650px;
+      margin: auto;
+      line-height: 1.5;
+      font-weight: 300;
+    }
+
+    /* Section styles */
+    section {
+      padding: 3rem 1.5rem;
+      background: white;
+      margin-bottom: 2rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+    }
+    section h2 {
+      font-size: 1.9rem;
+      margin-bottom: 1.2rem;
+      color: #0047b3;
+      border-bottom: 3px solid #0066ff;
+      padding-bottom: 0.3rem;
+    }
+    section p {
+      line-height: 1.6;
+      font-weight: 400;
+      margin-bottom: 1rem;
+    }
+    ul.benefits-list {
+      list-style-type: disc;
+      margin-left: 1.25rem;
+      color: #555;
+    }
+
+    /* Responsive grid for features */
+    .features-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+    @media(min-width: 700px) {
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media(min-width: 1000px) {
+      .features-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    /* Feature item */
+    .feature {
+      background: #e9f0ff;
+      border-radius: 8px;
+      padding: 1.5rem;
+      box-shadow: inset 0 0 8px #c7d6fb;
+    }
+    .feature h3 {
+      margin-top: 0;
+      margin-bottom: 1rem;
+      color: #003580;
+      font-size: 1.3rem;
+    }
+    .feature p {
+      margin: 0;
+      color: #2a2a2a;
+    }
+
+    /* Case Study */
+    .case-study {
+      background: #0047b3;
+      color: white;
+      padding: 2rem 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 3px 12px rgb(0 0 0 / 0.15);
+    }
+    .case-study h2 {
+      border-color: #77b3ff;
+    }
+    .case-study ul {
+      margin-top: 1rem;
+      margin-left: 1.5rem;
+    }
+    .case-study li {
+      margin-bottom: 0.75rem;
+    }
+
+    /* Contact Form */
+    form {
+      max-width: 500px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    input, textarea {
+      font-size: 1rem;
+      padding: 0.75rem 1rem;
+      border: 1.8px solid #ccc;
+      border-radius: 6px;
+      resize: vertical;
+      transition: border-color 0.3s;
+    }
+    input:focus, textarea:focus {
+      border-color: #0066ff;
+      outline: none;
+    }
+    button {
+      background-color: #0066ff;
+      color: white;
+      font-weight: 600;
+      border: none;
+      padding: 0.9rem 1rem;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    button:hover {
+      background-color: #0047b3;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+      color: #777;
+    }
+
+    /* Alerts */
+    .alert {
+      display: none;
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+      color: #007a00;
+    }
+    .alert.error {
+      color: #b30000;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1>AI for Banking & Fraud Prevention</h1>
+    <p>Harness the power of artificial intelligence to detect and stop fraud in real-time, predict loan risks accurately, prevent identity theft, and provide seamless AI customer support.</p>
+  </div>
+</header>
+
+<main class="container">
+
+  <section aria-labelledby="fraud-detection">
+    <h2 id="fraud-detection">Real-time Fraud Detection During Online Payments</h2>
+    <p>Our AI-powered platform monitors every online payment transaction instantaneously, analyzing user behavior, transaction patterns, and device data to detect anomalies and block fraud attempts before funds leave your account.</p>
+  </section>
+
+  <section aria-labelledby="loan-risk">
+    <h2 id="loan-risk">Loan Default Risk Prediction</h2>
+    <p>Using advanced predictive analytics, AI assesses customer creditworthiness by analyzing transactional data, financial behavior, and external indicators to provide accurate loan default risk scores and reduce non-performing assets.</p>
+  </section>
+
+  <section aria-labelledby="identity-spam">
+    <h2 id="identity-spam">Identity Theft Prevention & Spam Number Detection</h2>
+    <p>Facial recognition, biometric authentication, and continuous identity validation protect users from identity theft, while AI-driven spam call and number detection block fraudulent and phishing attempts instantly.</p>
+  </section>
+
+  <section aria-labelledby="ai-support">
+    <h2 id="ai-support">AI Customer Support Chatbots</h2>
+    <p>Our intelligent chatbots provide uninterrupted, 24/7 support, answering customer queries efficiently, resolving common banking issues, and seamlessly escalating complex cases to human agents when necessary.</p>
+  </section>
+
+  <section class="case-study" aria-labelledby="case-study">
+    <h2 id="case-study">Case Study: UPI Apps Blocking Suspicious Transactions Using AI</h2>
+    <p>During a recent festival season, one of our partner UPI platforms integrated our AI fraud detection system. The AI continuously scanned transactions and flagged suspicious activities, such as large transfers to new payees at unusual times.</p>
+    <ul>
+      <li>Instantly blocked suspicious transactions exceeding preset risk thresholds.</li>
+      <li>Reduced fraud-related loss by over 75% within the first quarter.</li>
+      <li>Enabled frictionless customer experience with real-time alerts and authentication steps.</li>
+    </ul>
+    <p><strong>Example in Action:</strong> A user attempted a large midnight UPI payment to a previously uncontacted recipient. The AI flagged the transaction as suspicious and temporarily froze the payment. The user received an instant notification to verify the transfer, effectively stopping a potential fraud attempt in its tracks.</p>
+  </section>
+
+  <section aria-labelledby="contact">
+    <h2 id="contact">Contact Us</h2>
+    <p>If you want to enhance your banking security and customer experience with AI-driven solutions, get in touch with us.</p>
+    <form id="contact-form" aria-label="Contact form">
+      <input type="text" id="name" name="name" placeholder="Your Name" required aria-required="true" />
+      <input type="email" id="email" name="email" placeholder="Your Email" required aria-required="true" />
+      <textarea id="message" name="message" rows="4" placeholder="Your Message" required aria-required="true"></textarea>
+      <button type="submit">Send Message</button>
+      <div class="alert" id="form-alert"></div>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  &copy; 2025 FinSecure AI Technologies. All rights reserved.
+</footer>
+
+<script>
+  // Contact form submission simulation
+  const form = document.getElementById('contact-form');
+  const alertBox = document.getElementById('form-alert');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+
+    // Simple validation (HTML already handles required fields)
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const message = form.message.value.trim();
+
+    if (!name || !email || !message) {
+      alertBox.textContent = "Please fill in all required fields.";
+      alertBox.className = "alert error";
+      alertBox.style.display = 'block';
+      return;
+    }
+
+    // Simulate sending message (in real site, this would be handled server side)
+    alertBox.textContent = "Thank you for contacting us! We'll get back to you shortly.";
+    alertBox.className = "alert";
+    alertBox.style.display = 'block';
+
+    form.reset();
+  });
+</script>
+
+</body>
+</html>
